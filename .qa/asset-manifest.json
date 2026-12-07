@@ -1,0 +1,533 @@
+{
+  "totals": {
+    "before": 17602390,
+    "after": 2793176
+  },
+  "files": [
+    {
+      "source": "assets/archivo-130.png",
+      "output": "assets/optimized/archivo-130.webp",
+      "before": {
+        "width": 960,
+        "height": 540,
+        "pages": 1,
+        "delay": null,
+        "hasAlpha": false,
+        "bytes": 786804
+      },
+      "after": {
+        "width": 960,
+        "height": 540,
+        "pages": 1,
+        "delay": null,
+        "hasAlpha": false,
+        "bytes": 90492
+      }
+    },
+    {
+      "source": "assets/archivo-15.png",
+      "output": "assets/optimized/archivo-15.webp",
+      "before": {
+        "width": 960,
+        "height": 540,
+        "pages": 1,
+        "delay": null,
+        "hasAlpha": false,
+        "bytes": 597696
+      },
+      "after": {
+        "width": 960,
+        "height": 540,
+        "pages": 1,
+        "delay": null,
+        "hasAlpha": false,
+        "bytes": 47176
+      }
+    },
+    {
+      "source": "assets/archivo-190.png",
+      "output": "assets/optimized/archivo-190.webp",
+      "before": {
+        "width": 960,
+        "height": 540,
+        "pages": 1,
+        "delay": null,
+        "hasAlpha": false,
+        "bytes": 790058
+      },
+      "after": {
+        "width": 960,
+        "height": 540,
+        "pages": 1,
+        "delay": null,
+        "hasAlpha": false,
+        "bytes": 84950
+      }
+    },
+    {
+      "source": "assets/archivo-45.png",
+      "output": "assets/optimized/archivo-45.webp",
+      "before": {
+        "width": 960,
+        "height": 540,
+        "pages": 1,
+        "delay": null,
+        "hasAlpha": false,
+        "bytes": 852422
+      },
+      "after": {
+        "width": 960,
+        "height": 540,
+        "pages": 1,
+        "delay": null,
+        "hasAlpha": false,
+        "bytes": 92124
+      }
+    },
+    {
+      "source": "assets/archivo-85.png",
+      "output": "assets/optimized/archivo-85.webp",
+      "before": {
+        "width": 960,
+        "height": 540,
+        "pages": 1,
+        "delay": null,
+        "hasAlpha": false,
+        "bytes": 808498
+      },
+      "after": {
+        "width": 960,
+        "height": 540,
+        "pages": 1,
+        "delay": null,
+        "hasAlpha": false,
+        "bytes": 85824
+      }
+    },
+    {
+      "source": "assets/campo-luciana.jpeg",
+      "output": "assets/optimized/campo-luciana.webp",
+      "before": {
+        "width": 1200,
+        "height": 1600,
+        "pages": 1,
+        "delay": null,
+        "hasAlpha": false,
+        "bytes": 221437
+      },
+      "after": {
+        "width": 1200,
+        "height": 1600,
+        "pages": 1,
+        "delay": null,
+        "hasAlpha": false,
+        "bytes": 190274
+      }
+    },
+    {
+      "source": "assets/luciana-sagripanti.jpeg",
+      "output": "assets/optimized/luciana-sagripanti.webp",
+      "before": {
+        "width": 750,
+        "height": 375,
+        "pages": 1,
+        "delay": null,
+        "hasAlpha": false,
+        "bytes": 164331
+      },
+      "after": {
+        "width": 750,
+        "height": 375,
+        "pages": 1,
+        "delay": null,
+        "hasAlpha": false,
+        "bytes": 27604
+      }
+    },
+    {
+      "source": "assets/persona-archivo-miscelanea.png",
+      "output": "assets/optimized/persona-archivo-miscelanea.webp",
+      "before": {
+        "width": 523,
+        "height": 476,
+        "pages": 1,
+        "delay": null,
+        "hasAlpha": true,
+        "bytes": 677679
+      },
+      "after": {
+        "width": 523,
+        "height": 476,
+        "pages": 1,
+        "delay": null,
+        "hasAlpha": false,
+        "bytes": 30494
+      }
+    },
+    {
+      "source": "assets/persona-carolina.png",
+      "output": "assets/optimized/persona-carolina.webp",
+      "before": {
+        "width": 437,
+        "height": 517,
+        "pages": 1,
+        "delay": null,
+        "hasAlpha": true,
+        "bytes": 531330
+      },
+      "after": {
+        "width": 437,
+        "height": 517,
+        "pages": 1,
+        "delay": null,
+        "hasAlpha": false,
+        "bytes": 27616
+      }
+    },
+    {
+      "source": "assets/persona-dario.png",
+      "output": "assets/optimized/persona-dario.webp",
+      "before": {
+        "width": 202,
+        "height": 214,
+        "pages": 1,
+        "delay": null,
+        "hasAlpha": true,
+        "bytes": 108252
+      },
+      "after": {
+        "width": 202,
+        "height": 214,
+        "pages": 1,
+        "delay": null,
+        "hasAlpha": false,
+        "bytes": 6230
+      }
+    },
+    {
+      "source": "assets/persona-francisco.jpg",
+      "output": "assets/optimized/persona-francisco.webp",
+      "before": {
+        "width": 1440,
+        "height": 1440,
+        "pages": 1,
+        "delay": null,
+        "hasAlpha": false,
+        "bytes": 493741
+      },
+      "after": {
+        "width": 640,
+        "height": 640,
+        "pages": 1,
+        "delay": null,
+        "hasAlpha": false,
+        "bytes": 165324
+      }
+    },
+    {
+      "source": "assets/persona-german.png",
+      "output": "assets/optimized/persona-german.webp",
+      "before": {
+        "width": 294,
+        "height": 302,
+        "pages": 1,
+        "delay": null,
+        "hasAlpha": true,
+        "bytes": 208958
+      },
+      "after": {
+        "width": 294,
+        "height": 302,
+        "pages": 1,
+        "delay": null,
+        "hasAlpha": false,
+        "bytes": 9030
+      }
+    },
+    {
+      "source": "assets/persona-gloria.png",
+      "output": "assets/optimized/persona-gloria.webp",
+      "before": {
+        "width": 685,
+        "height": 571,
+        "pages": 1,
+        "delay": null,
+        "hasAlpha": true,
+        "bytes": 761719
+      },
+      "after": {
+        "width": 640,
+        "height": 533,
+        "pages": 1,
+        "delay": null,
+        "hasAlpha": false,
+        "bytes": 33662
+      }
+    },
+    {
+      "source": "assets/persona-guillermo.png",
+      "output": "assets/optimized/persona-guillermo.webp",
+      "before": {
+        "width": 815,
+        "height": 854,
+        "pages": 1,
+        "delay": null,
+        "hasAlpha": true,
+        "bytes": 1469349
+      },
+      "after": {
+        "width": 640,
+        "height": 671,
+        "pages": 1,
+        "delay": null,
+        "hasAlpha": false,
+        "bytes": 39180
+      }
+    },
+    {
+      "source": "assets/persona-ivana-mandinga.jpeg",
+      "output": "assets/optimized/persona-ivana-mandinga.webp",
+      "before": {
+        "width": 1070,
+        "height": 1070,
+        "pages": 1,
+        "delay": null,
+        "hasAlpha": false,
+        "bytes": 116924
+      },
+      "after": {
+        "width": 640,
+        "height": 640,
+        "pages": 1,
+        "delay": null,
+        "hasAlpha": false,
+        "bytes": 60294
+      }
+    },
+    {
+      "source": "assets/persona-laura-meinero.jpeg",
+      "output": "assets/optimized/persona-laura-meinero.webp",
+      "before": {
+        "width": 1080,
+        "height": 1440,
+        "pages": 1,
+        "delay": null,
+        "hasAlpha": false,
+        "bytes": 255198
+      },
+      "after": {
+        "width": 640,
+        "height": 853,
+        "pages": 1,
+        "delay": null,
+        "hasAlpha": false,
+        "bytes": 151816
+      }
+    },
+    {
+      "source": "assets/persona-micaela.jpeg",
+      "output": "assets/optimized/persona-micaela.webp",
+      "before": {
+        "width": 1070,
+        "height": 713,
+        "pages": 1,
+        "delay": null,
+        "hasAlpha": false,
+        "bytes": 84585
+      },
+      "after": {
+        "width": 640,
+        "height": 426,
+        "pages": 1,
+        "delay": null,
+        "hasAlpha": false,
+        "bytes": 43542
+      }
+    },
+    {
+      "source": "assets/persona-paula-melegatti.png",
+      "output": "assets/optimized/persona-paula-melegatti.webp",
+      "before": {
+        "width": 337,
+        "height": 438,
+        "pages": 1,
+        "delay": null,
+        "hasAlpha": true,
+        "bytes": 322176
+      },
+      "after": {
+        "width": 337,
+        "height": 438,
+        "pages": 1,
+        "delay": null,
+        "hasAlpha": false,
+        "bytes": 21932
+      }
+    },
+    {
+      "source": "assets/persona-santiago.png",
+      "output": "assets/optimized/persona-santiago.webp",
+      "before": {
+        "width": 679,
+        "height": 685,
+        "pages": 1,
+        "delay": null,
+        "hasAlpha": true,
+        "bytes": 1088936
+      },
+      "after": {
+        "width": 640,
+        "height": 646,
+        "pages": 1,
+        "delay": null,
+        "hasAlpha": false,
+        "bytes": 53634
+      }
+    },
+    {
+      "source": "assets/persona-viviana.png",
+      "output": "assets/optimized/persona-viviana.webp",
+      "before": {
+        "width": 1234,
+        "height": 840,
+        "pages": 1,
+        "delay": null,
+        "hasAlpha": true,
+        "bytes": 1906244
+      },
+      "after": {
+        "width": 640,
+        "height": 436,
+        "pages": 1,
+        "delay": null,
+        "hasAlpha": false,
+        "bytes": 27246
+      }
+    },
+    {
+      "source": "assets/portada-agroecologia-a-la-carta.png",
+      "output": "assets/optimized/portada-agroecologia-a-la-carta.webp",
+      "before": {
+        "width": 704,
+        "height": 779,
+        "pages": 1,
+        "delay": null,
+        "hasAlpha": false,
+        "bytes": 1086030
+      },
+      "after": {
+        "width": 704,
+        "height": 779,
+        "pages": 1,
+        "delay": null,
+        "hasAlpha": false,
+        "bytes": 138448
+      }
+    },
+    {
+      "source": "assets/portada-agroecologia-horizontal.png",
+      "output": "assets/optimized/portada-agroecologia-horizontal.webp",
+      "before": {
+        "width": 775,
+        "height": 734,
+        "pages": 1,
+        "delay": null,
+        "hasAlpha": false,
+        "bytes": 1025724
+      },
+      "after": {
+        "width": 775,
+        "height": 734,
+        "pages": 1,
+        "delay": null,
+        "hasAlpha": false,
+        "bytes": 112370
+      }
+    },
+    {
+      "source": "assets/webinar-nueva-semilla.jpg",
+      "output": "assets/optimized/webinar-nueva-semilla.webp",
+      "before": {
+        "width": 1070,
+        "height": 660,
+        "pages": 1,
+        "delay": null,
+        "hasAlpha": false,
+        "bytes": 142791
+      },
+      "after": {
+        "width": 1070,
+        "height": 660,
+        "pages": 1,
+        "delay": null,
+        "hasAlpha": false,
+        "bytes": 140406
+      }
+    },
+    {
+      "source": "assets/logo-20-aniversario.webp",
+      "output": "assets/optimized/logo-20-aniversario.webp",
+      "before": {
+        "width": 1798,
+        "height": 875,
+        "pages": 7,
+        "delay": [
+          1400,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100
+        ],
+        "hasAlpha": true,
+        "bytes": 3101508
+      },
+      "after": {
+        "width": 900,
+        "height": 438,
+        "pages": 7,
+        "delay": [
+          1400,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100
+        ],
+        "hasAlpha": true,
+        "bytes": 1113508
+      }
+    },
+    {
+      "source": "assets/logo-20-aniversario.webp",
+      "output": "assets/optimized/logo-20-aniversario-static.webp",
+      "purpose": "reduced-motion",
+      "before": {
+        "width": 1798,
+        "height": 875,
+        "pages": 7,
+        "delay": [
+          1400,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100
+        ],
+        "hasAlpha": true,
+        "bytes": 3101508
+      },
+      "after": {
+        "width": 900,
+        "height": 438,
+        "pages": 1,
+        "delay": null,
+        "hasAlpha": true,
+        "bytes": 157940
+      }
+    }
+  ]
+}

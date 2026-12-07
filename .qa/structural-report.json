@@ -1,0 +1,366 @@
+{
+  "kind": "structure-and-interaction-simulation",
+  "browserOpened": false,
+  "networkRequestsEnabled": false,
+  "visualLayoutVerified": false,
+  "limitations": [
+    "DOM simulation does not verify layout, image rendering, real focus visibility or browser scrolling.",
+    "External links are checked as addresses only; no network requests are sent.",
+    "Responsive checks inspect CSS rules; they do not prove that a viewport renders correctly.",
+    "Media checks verify controls and descriptive associations, not the accuracy or completeness of captions or transcripts."
+  ],
+  "routes": [
+    {
+      "route": "inicio",
+      "passed": true
+    },
+    {
+      "route": "explorar",
+      "passed": true
+    },
+    {
+      "route": "asesoramiento",
+      "passed": true
+    },
+    {
+      "route": "propuestas",
+      "passed": true
+    },
+    {
+      "route": "gastronomia",
+      "passed": true
+    },
+    {
+      "route": "mapa",
+      "passed": true
+    },
+    {
+      "route": "quienes-somos",
+      "passed": true
+    },
+    {
+      "route": "asesoramiento/agroecologico",
+      "passed": true
+    },
+    {
+      "route": "asesoramiento/horticola",
+      "passed": true
+    },
+    {
+      "route": "asesoramiento/bovino",
+      "passed": true
+    },
+    {
+      "route": "asesoramiento/caprino",
+      "passed": true
+    },
+    {
+      "route": "asesoramiento/ovino",
+      "passed": true
+    },
+    {
+      "route": "asesoramiento/porcino",
+      "passed": true
+    },
+    {
+      "route": "asesoramiento/avicola",
+      "passed": true
+    },
+    {
+      "route": "asesoramiento/apicola",
+      "passed": true
+    },
+    {
+      "route": "asesoramiento/fungicultura",
+      "passed": true
+    },
+    {
+      "route": "asesoramiento/fitomedicina",
+      "passed": true
+    },
+    {
+      "route": "asesoramiento/permacultura",
+      "passed": true
+    },
+    {
+      "route": "asesoramiento/transicion",
+      "passed": true
+    },
+    {
+      "route": "asesoramiento/veterinario",
+      "passed": true
+    },
+    {
+      "route": "asesoramiento/psicologico",
+      "passed": true
+    },
+    {
+      "route": "asesoramiento/bioconstruccion",
+      "passed": true
+    },
+    {
+      "route": "propuestas/conferencias",
+      "passed": true
+    },
+    {
+      "route": "propuestas/voluntariados",
+      "passed": true
+    },
+    {
+      "route": "propuestas/workshops",
+      "passed": true
+    },
+    {
+      "route": "gastronomia/tiendas",
+      "passed": true
+    },
+    {
+      "route": "gastronomia/ferias",
+      "passed": true
+    },
+    {
+      "route": "gastronomia/venta-directa",
+      "passed": true
+    },
+    {
+      "route": "gastronomia/experiencias",
+      "passed": true
+    },
+    {
+      "route": "gastronomia/slow-food",
+      "passed": true
+    },
+    {
+      "route": "gastronomia/venta-directa/pollo-de-campo",
+      "passed": true
+    },
+    {
+      "route": "gastronomia/venta-directa/lechones",
+      "passed": true
+    },
+    {
+      "route": "gastronomia/venta-directa/quesos",
+      "passed": true
+    },
+    {
+      "route": "gastronomia/venta-directa/miel",
+      "passed": true
+    },
+    {
+      "route": "gastronomia/venta-directa/pollitos",
+      "passed": true
+    },
+    {
+      "route": "gastronomia/venta-directa/girgolas",
+      "passed": true
+    },
+    {
+      "route": "gastronomia/venta-directa/huevos",
+      "passed": true
+    },
+    {
+      "route": "gastronomia/venta-directa/maiz-agroecologico",
+      "passed": true
+    },
+    {
+      "route": "gastronomia/venta-directa/fitomedicina-producto",
+      "passed": true
+    },
+    {
+      "route": "gastronomia/experiencias/merienda-con-cabras",
+      "passed": true
+    },
+    {
+      "route": "gastronomia/experiencias/merienda-a-campo",
+      "passed": true
+    },
+    {
+      "route": "quienes-somos/agroecologia",
+      "passed": true
+    },
+    {
+      "route": "quienes-somos/historia",
+      "passed": true
+    },
+    {
+      "route": "quienes-somos/participantes",
+      "passed": true
+    },
+    {
+      "route": "quienes-somos/contenido-mediatico",
+      "passed": true
+    },
+    {
+      "route": "quienes-somos/20-anos",
+      "passed": true
+    },
+    {
+      "route": "quienes-somos/bibliografia",
+      "passed": true
+    },
+    {
+      "route": "quienes-somos/contacto",
+      "passed": true
+    },
+    {
+      "route": "quienes-somos/participantes/el-buen-vivir",
+      "passed": true
+    },
+    {
+      "route": "quienes-somos/participantes/el-milagro",
+      "passed": true
+    },
+    {
+      "route": "quienes-somos/participantes/la-ponderosa",
+      "passed": true
+    },
+    {
+      "route": "quienes-somos/participantes/el-arroyito",
+      "passed": true
+    },
+    {
+      "route": "quienes-somos/participantes/granja-chica",
+      "passed": true
+    },
+    {
+      "route": "quienes-somos/participantes/la-pequelette",
+      "passed": true
+    },
+    {
+      "route": "quienes-somos/participantes/la-mandinga",
+      "passed": true
+    },
+    {
+      "route": "quienes-somos/participantes/los-chanaritos",
+      "passed": true
+    },
+    {
+      "route": "quienes-somos/participantes/paula-edgardo",
+      "passed": true
+    },
+    {
+      "route": "quienes-somos/participantes/tres-acequias",
+      "passed": true
+    },
+    {
+      "route": "quienes-somos/participantes/el-alto-lindo",
+      "passed": true
+    },
+    {
+      "route": "contenido-mediatico",
+      "canonical": "quienes-somos/contenido-mediatico",
+      "passed": true
+    },
+    {
+      "route": "bibliografia",
+      "canonical": "quienes-somos/bibliografia",
+      "passed": true
+    },
+    {
+      "route": "veinte-anos",
+      "canonical": "quienes-somos/20-anos",
+      "passed": true
+    },
+    {
+      "route": "archivo-y-noticias",
+      "canonical": "quienes-somos/contenido-mediatico",
+      "passed": true
+    },
+    {
+      "route": "quienes-somos/archivo-y-noticias",
+      "canonical": "quienes-somos/contenido-mediatico",
+      "passed": true
+    },
+    {
+      "route": "productos-y-experiencias",
+      "canonical": "gastronomia",
+      "passed": true
+    },
+    {
+      "route": "propuestas/talleres",
+      "canonical": "propuestas/workshops",
+      "passed": true
+    }
+  ],
+  "checks": [
+    {
+      "name": "original-content-ids-and-reference-files-preserved",
+      "passed": true,
+      "counts": {
+        "advice": 15,
+        "products": 9,
+        "experiences": 2,
+        "participants": 11,
+        "proposals": 3,
+        "about": 7,
+        "media": 23,
+        "books": 5
+      }
+    },
+    {
+      "name": "all-declared-and-linked-routes",
+      "passed": true,
+      "routeCount": 66,
+      "linkedRouteCount": 58
+    },
+    {
+      "name": "menu-expanded-escape-focus-navigation",
+      "passed": true
+    },
+    {
+      "name": "archive-filters-counts-history-state-scroll",
+      "passed": true,
+      "simulatedScroll": true
+    },
+    {
+      "name": "shareable-archive-filter-url-reload-invalid-value-focus-scroll",
+      "passed": true,
+      "isolatedDocuments": 6
+    },
+    {
+      "name": "logo-native-pause-resume-reduced-motion-route-announcements",
+      "passed": true,
+      "actualKeyboardActivationVerified": false
+    },
+    {
+      "name": "video-native-controls-labelled-description",
+      "passed": true,
+      "mediaAlternativeAccuracyVerified": false
+    },
+    {
+      "name": "confirmed-establishment-names-participant-memberships-and-photo-deduplication",
+      "passed": true,
+      "establishments": 11,
+      "additionalParticipants": 2,
+      "originalIvanaRoutePreserved": true
+    },
+    {
+      "name": "unknown-routes-do-not-show-first-record",
+      "passed": true,
+      "count": 5
+    },
+    {
+      "name": "animated-and-reduced-motion-logo-sources",
+      "passed": true
+    },
+    {
+      "name": "css-syntax-local-fonts-mobile-label-rule",
+      "passed": true,
+      "stylesheets": 2,
+      "rules": 389,
+      "localUrls": 5,
+      "fontFaceCount": 5,
+      "visualLayoutVerified": false
+    },
+    {
+      "name": "file-url-dom-history-navigation-back-aliases-filter-deep-link",
+      "passed": true,
+      "aliases": 2,
+      "networkRequestsEnabled": false,
+      "visualLayoutVerified": false
+    }
+  ],
+  "errors": [],
+  "passed": true,
+  "runtimeErrors": []
+}
